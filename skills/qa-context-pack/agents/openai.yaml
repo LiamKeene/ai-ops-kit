@@ -1,0 +1,5 @@
+version: 1
+display_name: QA Context Pack
+short_description: Build a QA-focused validation pack for a commit, PR, or ticket using git, Jira, PR, and CI context.
+default_prompt: Generate a QA context pack for the provided change anchor.
+allow_implicit_invocation: true

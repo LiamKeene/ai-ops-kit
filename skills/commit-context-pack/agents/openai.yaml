@@ -1,0 +1,4 @@
+version: 1
+display_name: Commit Context Pack
+short_description: Build contextual evidence for a commit SHA across git, PR, issue, and CI systems.
+default_prompt: Generate a commit context pack for the provided SHA.

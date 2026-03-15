@@ -1,0 +1,4 @@
+version: 1
+display_name: UAT Smoke Runner
+short_description: Run headless UAT smoke flows with evidence.
+default_prompt: Use $uat-smoke-runner to run a short headless browser smoke check against the provided UAT URL and report the outcome with screenshots.

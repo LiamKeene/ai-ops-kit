@@ -11,3 +11,5 @@ Version-controlled workspace for Codex skills and supporting AI workflow assets.
 ## Current Skills
 
 - `commit-context-pack`
+- `qa-context-pack`
+- `uat-smoke-runner`

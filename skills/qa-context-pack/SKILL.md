@@ -1,15 +1,6 @@
 ---
 name: qa-context-pack
-description: >-
-  Investigate one software change for QA and produce a short validation brief:
-  behavior summary, top test focus areas, regression risks, and existing
-  Jira/PR/CI evidence. Use when the user asks how QA should test a specific
-  commit, PR, ticket, or repo-qualified SHA; what should be validated for a
-  change; what regression risks exist; or what review, Jira, or CI evidence
-  matters to QA. Trigger on prompts such as "how should QA test 55d3e726",
-  "QA impact for LDOS-971", "what should I validate for this PR", or "test
-  scenarios for this commit". Do not use for generic repo history or purely
-  code-level developer investigation.
+description: Investigate one software change for QA and produce a short validation brief: behavior summary, top test focus areas, regression risks, and existing Jira/PR/CI evidence. Use when the user asks how QA should test a specific commit, PR, ticket, or repo-qualified SHA; what should be validated for a change; what regression risks exist; or what review, Jira, or CI evidence matters to QA. Trigger on prompts such as "how should QA test 55d3e726", "QA impact for LDOS-971", "what should I validate for this PR", or "test scenarios for this commit". Do not use for generic repo history or purely code-level developer investigation.
 ---
 
 # QA Context Pack

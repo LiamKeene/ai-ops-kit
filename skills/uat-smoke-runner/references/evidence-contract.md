@@ -8,8 +8,11 @@ Collect these artifacts unless blocked by the runner or environment:
 
 1. Initial page screenshot after the first stable render.
 2. Final state screenshot after the requested action path completes or fails.
-3. The exact URL used for the run.
-4. The exact smoke objective used to scope the run.
+3. A unique artifact directory under `uat-smoke-runner/.playwright-cli/<unique-run-id>/`.
+4. The exact URL used for the run.
+5. The exact smoke objective used to scope the run.
+
+Store related artifacts from the same run together in that directory, including screenshots, page snapshots, console logs, network logs, and any other files produced by `playwright-cli`.
 
 ## What To Note
 
@@ -38,4 +41,5 @@ Keep the report short and concrete.
 - Describe the action path in plain language.
 - Mention the last confirmed successful step before a failure.
 - Mention the screenshot names or locations if they were saved locally.
+- Mention the artifact directory path when files were saved locally.
 - If blocked, name the blocker and the minimum next input needed.
